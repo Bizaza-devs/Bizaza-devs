@@ -18,7 +18,8 @@
 | 02 | **Second Brain** — Obsidian vault wired to Claude Code, versioned with Git | Markdown · Hooks · Git | live |
 | 03 | **[Portfolio](https://bizaza-devs.github.io)** — v2: editorial design, GSAP motion, bklit-style activity charts, light/dark, live GitHub data | HTML · CSS · JS · GSAP | live |
 | 04 | **[Vivaldi Workspace](https://github.com/Bizaza-devs/vivaldi-workspace)** — Gemini Panel browser extension, privacy setup script, macOS-style UI | JS · Manifest V3 · Gemini API · Python | building |
-| 05 | **[Login pages](https://github.com/Bizaza-devs/login-pages)** — sign-in, create-account and reset-password, plain HTML/CSS/JS, accessible, dark/light | HTML · CSS · JS | live
+| 05 | **[Login pages](https://github.com/Bizaza-devs/login-pages)** — sign-in, create-account and reset-password, plain HTML/CSS/JS, accessible, dark/light | HTML · CSS · JS | live |
+| 06 | **[Claude-PurpleTeam](https://github.com/Bizaza-devs/Claude-PurpleTeam)** — purple-team plugin for Claude Code: published-test adversary emulation (Atomic Red Team, Caldera, Stratus) wired to detection, triage, IR, threat hunting and forensics · 53 skills, 19 commands, 7 agents | Markdown · Sigma · KQL · SPL · PowerShell · Python | live |
 
 ### Previews
 
@@ -36,6 +37,7 @@ front-end   HTML  CSS  JavaScript  responsive design  CSS animation
 e-commerce  Shopify  Liquid  theme development  e-commerce ops
 dev tools   Git  GitHub  GitHub Pages  Markdown
 ai          Claude Code  prompt engineering  workflow automation  Obsidian
+security    purple teaming  MITRE ATT&CK  detection engineering  Sigma  KQL
 brand       brand design  brand identity
 learning    accessibility  REST APIs  Python  production  content & social
 ```
