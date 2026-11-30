@@ -20,6 +20,7 @@
 | 04 | **[Vivaldi Workspace](https://github.com/Bizaza-devs/vivaldi-workspace)** — Gemini Panel browser extension, privacy setup script, macOS-style UI | JS · Manifest V3 · Gemini API · Python | building |
 | 05 | **[Login pages](https://github.com/Bizaza-devs/login-pages)** — sign-in, create-account and reset-password, plain HTML/CSS/JS, accessible, dark/light | HTML · CSS · JS | live |
 | 06 | **[Claude-PurpleTeam](https://github.com/Bizaza-devs/Claude-PurpleTeam)** — purple-team plugin for Claude Code: published-test adversary emulation (Atomic Red Team, Caldera, Stratus) wired to detection, triage, IR, threat hunting and forensics · 53 skills, 19 commands, 7 agents | Markdown · Sigma · KQL · SPL · PowerShell · Python | live |
+| 07 | **[Politika360](https://bizaza-devs.github.io/politika360/)** — school project: AI app concept that explains Hungarian and EU politics to 16–25 year olds, sourced and from every side · landing page, 12 verified topic cards, mascot, posters | Next.js · Tailwind · TypeScript | building |
 
 ### Previews
 
